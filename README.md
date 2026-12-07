@@ -27,6 +27,3 @@ In this practice dataset, students who completed the test preparation course hav
 
 ![Figure 2](Image/average_scores_by_group.png)
 
-**Code I Can Explain**
-
-1. Read a CSV file
