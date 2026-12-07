@@ -19,8 +19,8 @@ In this practice dataset, students who completed the test preparation course hav
 
 **Results**
 
-[![Figure 1](Image/test_prep_vs_math_score.png)](https://github.com/0153B052/animal/blob/main/image/test_prep_vs_math_score.png?raw=true)
+![Figure 1](https://github.com/0153B052/animal/blob/main/Image/test_prep_vs_math_score.png?raw=true)
 
-![Figure 2](Image/average_scores_by_group.png)
+![Figure 2](https://github.com/0153B052/animal/blob/main/Image/average_scores_by_group.png?raw=true)
 
 **Code I Can Explain**
