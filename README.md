@@ -20,8 +20,6 @@ In this practice dataset, students who completed the test preparation course hav
 ## Code I Can Explain
 ### 1. Read a CSV file
 ```python
-**Results**
+![Figure 1](Image/test_prep_vs_math_score.png)
 
-![Figure 1](images/test_prep_vs_math_score.png)
-
-![Figure 2](images/average_scores_by_group.png)
+![Figure 2](Image/average_scores_by_group.png)
