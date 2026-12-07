@@ -15,15 +15,7 @@ This small **practice dataset** is a public Kaggle dataset (Students Performance
 - matplotlib
 
 ## Results
-### Figure 1. Test preparation course and math score
-![Scatter plot](images/test_prep_vs_math_score.png)
-
-In this practice dataset, students who completed the test preparation course have a slightly higher average math score, but the score distributions still overlap, so participation alone does not explain all differences.
-
-### Figure 2. Average scores by group
-![Bar chart](images/average_scores_by_group.png)
-
-Students who did and did not complete the test preparation course show differences in average math, reading, and writing scores, but the differences are limited.
+In this practice dataset, students who completed the test preparation course have a slightly higher average math score, but the score distributions still overlap, so participation alone does not explain all differences. Students who did and did not complete the course also show differences in average math, reading, and writing scores, but the differences are limited.
 
 ## Code I Can Explain
 ### 1. Read a CSV file
