@@ -19,7 +19,14 @@ In this practice dataset, students who completed the test preparation course hav
 
 ## Code I Can Explain
 ### 1. Read a CSV file
-```python
+
+
+In this practice dataset, students who completed the test preparation course have a slightly... (你的英文段落)
+
 ![Figure 1](Image/test_prep_vs_math_score.png)
 
 ![Figure 2](Image/average_scores_by_group.png)
+
+**Code I Can Explain**
+
+1. Read a CSV file
