@@ -32,6 +32,7 @@ In this practice dataset, students who completed the test preparation course hav
 **Code I Can Explain**
 
 1. Read a CSV file
+1. Read a CSV file
 
 ```python
 df = pd.read_csv('StudentsPerformance.csv')
