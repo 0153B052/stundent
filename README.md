@@ -26,4 +26,3 @@ In this practice dataset, students who completed the test preparation course hav
 ![Figure 1](Image/test_prep_vs_math_score.png)
 
 ![Figure 2](Image/average_scores_by_group.png)
-
