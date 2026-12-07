@@ -21,8 +21,7 @@ In this practice dataset, students who completed the test preparation course hav
 
 In this practice dataset, students who completed the test preparation course have a slightly higher average math score, but the score distributions still overlap, so participation alone does not explain all differences. Students who did not complete the course also show differences in average math, reading, and writing scores, but the differences are limited.
 
-![Figure 1](Image/test_prep_vs_math_score.png)
+![Figure 1](Image/test_prep_vs_math_score.png?raw=true)
 
-![Figure 2](Image/average_scores_by_group.png)
-
+![Figure 2](Image/average_scores_by_group.png?raw=true)
 **Code I Can Explain**
