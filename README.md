@@ -50,3 +50,11 @@ This draws a bar chart comparing the average math score of students who complete
 ## Notebook
 
 [Open the Jupyter notebook](notebook/Untitled5.ipynb)
+
+## How I Used GenAI
+
+I asked GenAI to explain how to group data by test preparation course and plot the average scores. I then checked the code and made sure I could explain what it did.
+
+## What I Learned
+
+I learned how to read a CSV file, calculate group averages, create figures, organize a GitHub repository, and explain Python code in my own words.
