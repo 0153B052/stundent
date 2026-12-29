@@ -24,17 +24,29 @@ In this practice dataset, students who completed the test preparation course hav
 ## Code I Can Explain
 
 1. Read a CSV file
+
 ```python
 df = pd.read_csv('StudentsPerformance.csv')
 ```
 
+This reads the CSV file and stores the table in a pandas DataFrame called `df`.
+
+2. Calculate average scores
+
+```python
+df.groupby('test preparation course')[['math score', 'reading score', 'writing score']].mean()
+```
+
+This groups students by whether they completed the test preparation course and calculates the average scores for each group.
+
+3. Plot a bar chart
+
+```python
+df.groupby('test preparation course')['math score'].mean().plot(kind='bar')
+```
+
+This draws a bar chart comparing the average math score of students who completed the course with those who did not.
+
 ## Notebook
 
 [Open the Jupyter notebook](notebook/Untitled5.ipynb)
-2. Calculate average scores
-df.groupby('test preparation course')[['math score', 'reading score', 'writing score']].mean()
-This groups students by test preparation course and calculates the average math, reading, and writing scores for each group.
-
-3. Plot a bar chart
-df.groupby('test preparation course')['math score'].mean().plot(kind='bar')
-This draws a bar chart comparing the average math score of students who completed the course with those who did not.
