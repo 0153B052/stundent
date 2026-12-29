@@ -26,6 +26,8 @@ In this practice dataset, students who completed the test preparation course hav
 1. Read a CSV file
 ```python
 df = pd.read_csv('StudentsPerformance.csv')
+```
+
 ## Notebook
 
 [Open the Jupyter notebook](notebook/Untitled5.ipynb)
