@@ -58,3 +58,7 @@ I asked GenAI to explain how to group data by test preparation course and plot t
 ## What I Learned
 
 I learned how to read a CSV file, calculate group averages, create figures, organize a GitHub repository, and explain Python code in my own words.
+
+## Project Demonstration Video
+
+[Watch the demo video](video/Video%20Project%201.mp4)
